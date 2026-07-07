@@ -184,11 +184,13 @@ http://localhost:8080
 
 ### Home Page
 
-> *(Add screenshot here)*
+<img width="1846" height="966" alt="Screenshot 2026-07-07 124801" src="https://github.com/user-attachments/assets/ab1fda5a-a43a-46f1-9851-7b20b10b1572" />
+
 
 ### Result Page
 
-> *(Add screenshot here)*
+<img width="1919" height="802" alt="Screenshot 2026-07-07 181438" src="https://github.com/user-attachments/assets/63693be8-d1e8-42ee-bf7e-eddf1c3a376a" />
+
 
 ---
 
