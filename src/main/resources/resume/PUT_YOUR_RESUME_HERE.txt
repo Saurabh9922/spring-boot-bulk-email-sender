@@ -1,0 +1,11 @@
+This folder is empty.
+
+Add your resume PDF here with the exact filename referenced in
+application.properties (email.resume.path), e.g.:
+
+    src/main/resources/resume/Saurabh_Mapari.pdf
+
+If the file isn't here, every send will fail with:
+"Resume file not found on classpath at resume/...".
+
+Delete this placeholder file once you've added your resume.

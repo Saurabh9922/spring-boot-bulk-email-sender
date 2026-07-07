@@ -1,0 +1,37 @@
+body{
+
+    background:#f5f7fa;
+
+}
+
+.card{
+
+    border-radius:15px;
+
+}
+
+.card-header{
+
+    font-size:24px;
+
+    font-weight:bold;
+
+}
+
+textarea{
+
+    resize:none;
+
+}
+
+.btn{
+
+    font-size:18px;
+
+}
+
+.table th{
+
+    width:40%;
+
+}
